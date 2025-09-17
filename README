@@ -1,0 +1,6 @@
+# Det är överlagring eftersom man använder samma namn 
+på metoden, men man använder olika typer av parametrar.
+
+Man behöver inte komma på fler namn på metoder, 
+vilket kan bli rörigt.
+
